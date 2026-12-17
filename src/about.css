@@ -1,0 +1,55 @@
+#about {
+  position: relative;
+  z-index: 2;
+  overflow: clip;
+  background: var(--ref-colors-f2f2f2);
+  padding-block: var(--ref-spacing-120);
+}
+.about-inner, .about-media, .about-copy, .about-metrics li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  overflow: clip;
+}
+.about-inner, .about-photo { will-change: transform }
+.about-inner { gap: var(--ref-spacing-56) }
+.about-summary, .about-metrics {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: flex-end;
+  overflow: clip;
+}
+.about-media { width: 40%; gap: var(--ref-spacing-8) }
+.about-photo, .about-photo img { width: 100%; height: 334px; object-fit: cover }
+.about-copy { width: 55%; gap: var(--ref-spacing-24) }
+.about-metrics li { gap: var(--ref-spacing-16); align-items: center }
+.about-metrics p { color: var(--ref-colors-737373) }
+.about-number {
+  display: flex;
+  align-items: center;
+  padding-bottom: 3px;
+}
+.about-digit {
+  width: .62em;
+  height: 1.2em;
+  overflow: hidden;
+  font-variant-numeric: tabular-nums slashed-zero;
+}
+.about-digit > div { will-change: transform }
+.about-digit span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 1.2em;
+}
+.about-suffix { margin-left: .08em }
+@media (max-width: 767.98px) {
+  #about { --gutter: 16px; padding-block: var(--ref-spacing-80) }
+  .about-summary, .about-metrics { flex-direction: column; align-items: flex-start }
+  .about-summary { gap: var(--ref-spacing-24) }
+  .about-media, .about-copy { width: 100% }
+  .about-metrics { gap: var(--ref-spacing-32) }
+  .about-metrics li { align-items: flex-start }
+}
+.about-metrics li:last-child p { width: 100%; text-align: center }

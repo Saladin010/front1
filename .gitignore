@@ -1,0 +1,5 @@
+node_modules/
+dist/
+_reference/
+_actual/
+_verification/

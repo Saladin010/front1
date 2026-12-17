@@ -1,0 +1,564 @@
+/* Section 1: About Hero (reuses #hero sticky shell from hero.css) */
+.about-hero-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
+  filter: brightness(0.6);
+  z-index: 1;
+}
+
+.about-hero-overlay {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  width: 100%;
+  height: 100%;
+  padding-bottom: var(--ref-spacing-48);
+  will-change: transform;
+}
+
+.about-hero-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  width: 100%;
+  gap: var(--ref-spacing-10);
+}
+
+.about-hero-heading {
+  width: min(825.625px, 100%);
+  color: var(--ref-colors-f2f2f2);
+}
+
+/* Section 2: Our Story */
+#our-story {
+  position: relative;
+  z-index: 2;
+  overflow: clip;
+  background: var(--ref-colors-f2f2f2);
+  color: var(--ref-colors-0f0f0f);
+  padding-block: var(--ref-spacing-120);
+}
+
+.story-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--ref-spacing-24);
+  will-change: transform;
+}
+
+.story-columns {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  width: 100%;
+}
+
+.story-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30%;
+  gap: var(--ref-spacing-48);
+}
+
+.story-portrait {
+  width: 100%;
+  height: 480px;
+  overflow: clip;
+}
+
+.story-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
+}
+
+.story-lead {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.story-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  width: 60%;
+  gap: var(--ref-spacing-48);
+}
+
+.story-paragraphs {
+  display: flex;
+  flex-direction: column;
+  width: 70%;
+  gap: 20px;
+}
+
+.story-landscape {
+  width: 100%;
+  height: 500px;
+  overflow: clip;
+}
+
+.story-landscape img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
+}
+
+/* Section 3: Impact */
+#impact {
+  position: relative;
+  z-index: 2;
+  overflow: clip;
+  background: var(--ref-colors-f2f2f2);
+  color: var(--ref-colors-0f0f0f);
+  padding-block: var(--ref-spacing-120);
+}
+
+.impact-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+  will-change: transform;
+}
+
+.impact-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 40%;
+  gap: var(--ref-spacing-8);
+}
+
+.impact-metrics {
+  display: flex;
+  flex-direction: column;
+  width: 55%;
+  gap: var(--ref-spacing-80);
+}
+
+.impact-metric-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.impact-number-wrap {
+  width: 50%;
+}
+
+.impact-number {
+  display: inline-flex;
+  align-items: center;
+  padding-bottom: 3px;
+}
+
+.impact-digit {
+  width: 0.62em;
+  height: 1.2em;
+  overflow: hidden;
+  font-variant-numeric: tabular-nums slashed-zero;
+}
+
+.impact-digit > div {
+  will-change: transform;
+}
+
+.impact-digit span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 1.2em;
+}
+
+.impact-suffix {
+  margin-left: 0.08em;
+}
+
+.impact-desc {
+  width: 50%;
+  color: var(--ref-colors-737373);
+}
+
+/* Section 4: Our Team */
+#team {
+  position: relative;
+  z-index: 2;
+  overflow: clip;
+  background: var(--ref-colors-f2f2f2);
+  color: var(--ref-colors-0f0f0f);
+  padding-block: var(--ref-spacing-120);
+}
+
+.team-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+  will-change: transform;
+}
+
+.team-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 40%;
+  gap: var(--ref-spacing-8);
+}
+
+.team-title-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ref-spacing-24);
+  width: 100%;
+}
+
+.team-subtitle {
+  color: var(--ref-colors-737373);
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  row-gap: var(--ref-spacing-32);
+  column-gap: var(--ref-spacing-16);
+  width: 55%;
+}
+
+.team-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ref-spacing-8);
+}
+
+.team-photo {
+  width: 100%;
+  height: 350px;
+  overflow: clip;
+}
+
+.team-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
+}
+
+.team-meta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ref-spacing-4);
+}
+
+.team-role {
+  color: var(--ref-colors-737373);
+}
+
+/* Section 5: Awards */
+#awards {
+  position: relative;
+  z-index: 2;
+  overflow: clip;
+  background: var(--ref-colors-0f0f0f);
+  color: var(--ref-colors-f2f2f2);
+  padding-block: var(--ref-spacing-120);
+}
+
+.awards-inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ref-spacing-56);
+  will-change: transform;
+}
+
+.awards-header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--ref-spacing-8);
+}
+
+.awards-badge {
+  min-height: 38px;
+}
+
+.awards-heading-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  width: 100%;
+}
+
+.awards-heading-row h2 {
+  width: 40%;
+}
+
+.awards-subtitle {
+  width: 232px;
+  color: var(--ref-colors-b5b5b5);
+}
+
+.awards-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ref-spacing-24);
+  width: 100%;
+}
+
+.awards-row {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding-block: var(--ref-spacing-24);
+}
+
+.awards-row::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-bottom: 1px solid var(--ref-colors-2a2a2a);
+}
+
+.awards-name {
+  width: 50%;
+}
+
+.awards-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 50%;
+  gap: var(--ref-spacing-16);
+}
+
+.awards-org {
+  color: var(--ref-colors-b5b5b5);
+}
+
+.awards-year {
+  flex: none;
+  color: var(--ref-colors-f2f2f2);
+}
+
+/* Section 7: Trusted */
+#trusted {
+  position: relative;
+  z-index: 2;
+  overflow: clip;
+  background: var(--ref-colors-f2f2f2);
+  color: var(--ref-colors-0f0f0f);
+  padding-block: var(--ref-spacing-120);
+}
+
+.trusted-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--ref-spacing-56);
+  will-change: transform;
+}
+
+.trusted-title {
+  text-align: center;
+  width: 100%;
+}
+
+.trusted-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--ref-spacing-64);
+  width: 100%;
+}
+
+.trusted-slot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 42px;
+}
+
+.trusted-window {
+  position: relative;
+  width: 100%;
+  height: 40px;
+  overflow: hidden;
+}
+
+.trusted-track {
+  position: absolute;
+  inset: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  will-change: transform;
+  transition: transform 1s cubic-bezier(0.42, 0, 0.58, 1);
+}
+
+.trusted-track.no-transition {
+  transition: none;
+}
+
+.trusted-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 40px;
+  flex: none;
+}
+
+.trusted-item img {
+  display: block;
+  width: auto;
+  height: 40px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+@media (max-width: 1023px) {
+  .story-paragraphs {
+    width: 100%;
+  }
+  .awards-heading-row h2 {
+    width: 55%;
+  }
+}
+
+@media (max-width: 767.98px) {
+  #hero,
+  #our-story,
+  #impact,
+  #team,
+  #awards,
+  #trusted {
+    --gutter: 16px;
+  }
+
+  .about-hero-overlay {
+    padding-bottom: var(--ref-spacing-56);
+  }
+
+  .about-hero-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--ref-spacing-24);
+    padding-bottom: var(--ref-spacing-24);
+  }
+
+  .about-hero-heading {
+    width: 100%;
+    font-size: var(--type-h3-fontSize);
+    line-height: var(--type-h3-lineHeight);
+    letter-spacing: var(--type-h3-letterSpacing);
+  }
+
+  #our-story,
+  #impact,
+  #team,
+  #awards,
+  #trusted {
+    padding-block: var(--ref-spacing-80);
+  }
+
+  .story-columns {
+    flex-direction: column;
+    gap: var(--ref-spacing-48);
+  }
+
+  .story-left,
+  .story-right,
+  .story-paragraphs {
+    width: 100%;
+  }
+
+  .story-right,
+  .story-lead {
+    order: -1;
+  }
+
+  .impact-layout,
+  .team-layout {
+    flex-direction: column;
+    gap: var(--ref-spacing-56);
+  }
+
+  .impact-heading,
+  .impact-metrics,
+  .team-heading,
+  .team-grid {
+    width: 100%;
+  }
+
+  .impact-metric-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--ref-spacing-16);
+  }
+
+  .impact-number-wrap,
+  .impact-desc {
+    width: 100%;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .awards-heading-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--ref-spacing-24);
+  }
+
+  .awards-heading-row h2,
+  .awards-subtitle {
+    width: 100%;
+  }
+
+  .awards-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--ref-spacing-16);
+  }
+
+  .awards-name,
+  .awards-meta {
+    width: 100%;
+  }
+
+  .trusted-title {
+    width: 250px;
+  }
+
+  .trusted-grid {
+    row-gap: var(--ref-spacing-24);
+    column-gap: var(--ref-spacing-64);
+  }
+
+  .trusted-item img {
+    height: auto;
+    max-height: 40px;
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .trusted-track {
+    transition: none;
+  }
+}

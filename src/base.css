@@ -1,0 +1,41 @@
+@import "./reference.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply font-sans bg-ref-f2f2f2 text-ref-0f0f0f; font-size:var(--type-body-fontSize); line-height:var(--type-body-lineHeight) }
+.frame { padding-inline:var(--gutter) }
+.fit-text { display:block; white-space:nowrap }
+.fit-text svg { overflow:visible }
+.fit-desktop {display:none}
+@media(min-width: 768px){
+ .fit-mobile {display:none}
+ .fit-desktop {display:block}
+}
+.light {color:var(--ref-colors-f2f2f2)}
+.dark {color:var(--ref-colors-0f0f0f)}
+.action,.roll { position:relative; display:inline-flex; overflow:hidden; align-items:center; cursor:pointer; vertical-align:middle; white-space:nowrap }
+:is(.action,.roll):focus-visible {outline:2px solid currentColor;outline-offset:4px}
+.action {gap:var(--ref-spacing-8);padding:var(--ref-padding-2-0); --travel:671px}
+.action.plain {--travel:691px;padding:0 0 3px}
+.action:disabled {cursor:default}
+.arrow {position:relative;width:20px;height:20px;overflow:hidden}
+.arrow svg {position:absolute;inset:0;width:100%;height:100%;transition:transform var(--duration-arrow) var(--ease-arrow)}
+.arrow svg+svg {left:-100%;top:100%}
+.action:not(:disabled):is(:hover,:focus-visible) svg {transform:translate(100%,-100%)}
+.rule {position:absolute;inset:auto 0 0;height:1px;background:currentColor;box-shadow:calc(-1 * var(--travel)) 0 currentColor;transition:transform var(--duration-arrow) var(--ease-arrow)}
+.plain .rule {transition:transform var(--duration-line) var(--ease-line)}
+.action:not(:disabled):is(:hover,:focus-visible) .rule {transform:translateX(var(--travel))}
+.roll {height:24px;color:var(--ref-colors-b5b5b5)}
+.roll span {transition:transform var(--duration-roll) var(--ease-roll),color var(--duration-roll) var(--ease-roll)}
+.roll span+span {position:absolute;top:46.40625px;color:var(--ref-colors-f2f2f2)}
+.roll:is(:hover,:focus-visible) span {transform:translateY(-44.8125px);color:var(--ref-colors-f2f2f2)}
+.badge {display:inline-flex;align-items:center;gap:var(--ref-spacing-10);padding:var(--ref-spacing-4)}
+.badge.dark {color:var(--ref-colors-737373);--solid:var(--ref-colors-000000);--ring:var(--ref-colors-0f0f0f-60)}
+.badge.light {color:var(--ref-colors-8a8a8a);--solid:var(--ref-colors-f2f2f2);--ring:var(--ref-colors-f2f2f2-60)}
+.dot {position:relative;width:10px;height:10px;border-radius:50%;background:var(--solid)}
+.dot::before {content:"";position:absolute;inset:0;border-radius:inherit;background:var(--ring);animation:pulse 1500ms linear infinite}
+@media(prefers-reduced-motion:reduce){
+ .dot::before {animation:none}
+ .rule,.arrow svg,.roll span {transition:none}
+}

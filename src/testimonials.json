@@ -1,0 +1,30 @@
+{
+  "reviews": [
+    {
+      "name": "Emma Carter",
+      "role": "Homeowner",
+      "quote": "\"The design decisions were practical and well thought out, making the space easy to use and maintain.\"",
+      "src": "https://framerusercontent.com/images/5oV34Py33copHWuSi1cNeJBxMWY.jpg?width=5456&height=3660",
+      "srcset": "https://framerusercontent.com/images/5oV34Py33copHWuSi1cNeJBxMWY.jpg?scale-down-to=512&width=5456&height=3660 512w,https://framerusercontent.com/images/5oV34Py33copHWuSi1cNeJBxMWY.jpg?scale-down-to=1024&width=5456&height=3660 1024w,https://framerusercontent.com/images/5oV34Py33copHWuSi1cNeJBxMWY.jpg?scale-down-to=2048&width=5456&height=3660 2048w,https://framerusercontent.com/images/5oV34Py33copHWuSi1cNeJBxMWY.jpg?scale-down-to=4096&width=5456&height=3660 4096w,https://framerusercontent.com/images/5oV34Py33copHWuSi1cNeJBxMWY.jpg?width=5456&height=3660 5456w",
+      "alt": "A young woman with blonde hair wearing a sweater."
+    },
+    {
+      "name": "James Bennett",
+      "role": "Property Developer",
+      "quote": "\"The team maintained clarity at every stage, resulting in a space that feels simple, functional, and complete.\"",
+      "src": "https://framerusercontent.com/images/mrFa6YEoOnAd0HKlUP7xIufmHjw.jpg?width=5152&height=7728",
+      "srcset": "https://framerusercontent.com/images/mrFa6YEoOnAd0HKlUP7xIufmHjw.jpg?scale-down-to=1024&width=5152&height=7728 682w,https://framerusercontent.com/images/mrFa6YEoOnAd0HKlUP7xIufmHjw.jpg?scale-down-to=2048&width=5152&height=7728 1365w,https://framerusercontent.com/images/mrFa6YEoOnAd0HKlUP7xIufmHjw.jpg?scale-down-to=4096&width=5152&height=7728 2730w,https://framerusercontent.com/images/mrFa6YEoOnAd0HKlUP7xIufmHjw.jpg?width=5152&height=7728 5152w",
+      "alt": "A man with dark hair in a black shirt."
+    },
+    {
+      "name": "Lucas Turner",
+      "role": "Restaurant Owner",
+      "quote": "\"Communication remained consistent throughout, and the execution was handled smoothly without delays.\"",
+      "src": "https://framerusercontent.com/images/lWwBQSfqX5vUZFT248dCZFpU.jpg?width=4000&height=6000",
+      "srcset": "https://framerusercontent.com/images/lWwBQSfqX5vUZFT248dCZFpU.jpg?scale-down-to=1024&width=4000&height=6000 682w,https://framerusercontent.com/images/lWwBQSfqX5vUZFT248dCZFpU.jpg?scale-down-to=2048&width=4000&height=6000 1365w,https://framerusercontent.com/images/lWwBQSfqX5vUZFT248dCZFpU.jpg?scale-down-to=4096&width=4000&height=6000 2730w,https://framerusercontent.com/images/lWwBQSfqX5vUZFT248dCZFpU.jpg?width=4000&height=6000 4000w",
+      "alt": "A person wearing sunglasses in red lighting"
+    }
+  ],
+  "starPath": "M 9.749 15.477 L 14.879 18.632 C 15.151 18.797 15.496 18.782 15.753 18.594 C 16.01 18.406 16.128 18.082 16.053 17.772 L 14.658 11.886 L 19.223 7.948 C 19.461 7.739 19.552 7.409 19.455 7.108 C 19.357 6.806 19.09 6.592 18.774 6.563 L 12.783 6.075 L 10.475 0.488 C 10.354 0.193 10.068 0 9.749 0 C 9.431 0 9.144 0.193 9.023 0.488 L 6.715 6.075 L 0.724 6.563 C 0.406 6.59 0.136 6.806 0.038 7.109 C -0.06 7.412 0.034 7.745 0.275 7.953 L 4.84 11.89 L 3.445 17.772 C 3.37 18.082 3.488 18.406 3.745 18.594 C 4.002 18.782 4.347 18.797 4.619 18.632 Z",
+  "hoverEase": "linear(0 0%, 0.0235 2.5641025641025643%, 0.083 5.128205128205128%, 0.1647 7.692307692307692%, 0.2582 10.256410256410255%, 0.3557 12.82051282051282%, 0.4517 15.384615384615383%, 0.5423 17.94871794871795%, 0.6252 20.51282051282051%, 0.6991 23.076923076923077%, 0.7636 25.641025641025642%, 0.8186 28.205128205128208%, 0.8647 30.769230769230774%, 0.9025 33.333333333333336%, 0.933 35.8974358974359%, 0.9571 38.46153846153846%, 0.9756 41.02564102564102%, 0.9895 43.589743589743584%, 0.9996 46.153846153846146%, 1.0065 48.71794871794871%, 1.0111 51.28205128205127%, 1.0137 53.84615384615383%, 1.0149 56.410256410256395%, 1.0151 58.97435897435896%, 1.0146 61.53846153846152%, 1.0136 64.10256410256409%, 1.0123 66.66666666666666%, 1.0108 69.23076923076923%, 1.0093 71.7948717948718%, 1.0079 74.35897435897436%, 1.0066 76.92307692307693%, 1.0053 79.4871794871795%, 1.0043 82.05128205128207%, 1.0033 84.61538461538463%, 1.0025 87.17948717948718%, 1.0019 89.74358974358975%, 1.0013 92.30769230769232%, 1.0009 94.87179487179488%, 1.0006 97.43589743589743%, 1 100%)"
+}

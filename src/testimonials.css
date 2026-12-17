@@ -1,0 +1,68 @@
+#testimonials {
+  position: relative;
+  z-index: 2;
+  padding-block: var(--ref-spacing-120);
+  background: var(--ref-colors-f2f2f2);
+  color: var(--ref-colors-0f0f0f);
+  overflow: clip;
+}
+.reviews-inner { will-change: transform }
+.reviews-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--ref-spacing-8);
+  margin-bottom: var(--ref-spacing-56);
+}
+.reviews-heading h2 { width: 57% }
+.reviews-body, .reviews-side {
+  display: flex;
+  justify-content: space-between;
+}
+.reviews-body figure { width: 65% }
+.reviews-body figcaption, .review-score, .review-stars, .review-controls {
+  display: flex;
+  align-items: center;
+  gap: var(--ref-spacing-8);
+}
+.reviews-body img { width: 40px; height: 40px; object-fit: cover }
+.reviews-body blockquote { width: 70%; margin-top: var(--ref-spacing-24) }
+.review-role, .review-rating p { color: var(--ref-colors-737373) }
+.reviews-side {
+  width: 30%;
+  flex-direction: column;
+  align-items: flex-end;
+}
+.review-rating {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--ref-spacing-4);
+}
+.review-stars { gap: var(--ref-spacing-2) }
+.review-controls { gap: var(--ref-spacing-16) }
+.review-controls button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--ref-colors-0f0f0f);
+  transition-property: background-color, color;
+  transition-duration: 400ms;
+}
+.review-controls button:first-child svg { transform: rotate(180deg) }
+.review-controls button:is(:hover, :focus-visible) {
+  background: var(--ref-colors-0f0f0f);
+  color: var(--ref-colors-f2f2f2);
+}
+@media (max-width: 767.98px) {
+  #testimonials { --gutter: 16px; padding-block: var(--ref-spacing-80) }
+  .reviews-heading h2, .reviews-body figure, .reviews-body blockquote, .reviews-side { width: 100% }
+  .reviews-body { flex-direction: column; gap: var(--ref-spacing-48) }
+  .reviews-side { flex-direction: row }
+  .review-rating { align-items: flex-start; width: min-content }
+  .review-score { width: max-content }
+}
+@media (prefers-reduced-motion: reduce) {
+  .review-controls button { transition-duration: 0ms }
+}

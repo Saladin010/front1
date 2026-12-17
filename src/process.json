@@ -1,0 +1,42 @@
+[
+  {
+    "number": "/01  ",
+    "title": "Discover",
+    "description": "We understand your vision, lifestyle, and spatial requirements.",
+    "image": {
+      "src": "https://framerusercontent.com/images/9ZEWbgBycN2aHtECMXqUOq0uu8.png?width=1024&height=1536",
+      "srcset": "https://framerusercontent.com/images/9ZEWbgBycN2aHtECMXqUOq0uu8.png?scale-down-to=1024&width=1024&height=1536 682w,https://framerusercontent.com/images/9ZEWbgBycN2aHtECMXqUOq0uu8.png?width=1024&height=1536 1024w",
+      "alt": ""
+    }
+  },
+  {
+    "number": "/02",
+    "title": "Concept",
+    "description": "We define the layout, atmosphere, and overall design direction.",
+    "image": {
+      "src": "https://framerusercontent.com/images/1MIUzNN1XNO3YCtFwqtUiuqpdZ4.png?width=1024&height=1536",
+      "srcset": "https://framerusercontent.com/images/1MIUzNN1XNO3YCtFwqtUiuqpdZ4.png?scale-down-to=1024&width=1024&height=1536 682w,https://framerusercontent.com/images/1MIUzNN1XNO3YCtFwqtUiuqpdZ4.png?width=1024&height=1536 1024w",
+      "alt": ""
+    }
+  },
+  {
+    "number": "/03",
+    "title": "Developement",
+    "description": "We refine materials, lighting, furniture, and spatial details.",
+    "image": {
+      "src": "https://framerusercontent.com/images/cE5088JgyaKuK3KY2hltZ5Bz1yI.png?width=1024&height=1536",
+      "srcset": "https://framerusercontent.com/images/cE5088JgyaKuK3KY2hltZ5Bz1yI.png?scale-down-to=1024&width=1024&height=1536 682w,https://framerusercontent.com/images/cE5088JgyaKuK3KY2hltZ5Bz1yI.png?width=1024&height=1536 1024w",
+      "alt": ""
+    }
+  },
+  {
+    "number": "/04",
+    "title": "Execution",
+    "description": "We execute the design with consistency and attention to detail.",
+    "image": {
+      "src": "https://framerusercontent.com/images/hyb4eTno1ijqnjwVrSlfbzqd8l8.png?width=1024&height=1536",
+      "srcset": "https://framerusercontent.com/images/hyb4eTno1ijqnjwVrSlfbzqd8l8.png?scale-down-to=1024&width=1024&height=1536 682w,https://framerusercontent.com/images/hyb4eTno1ijqnjwVrSlfbzqd8l8.png?width=1024&height=1536 1024w",
+      "alt": ""
+    }
+  }
+]

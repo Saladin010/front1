@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Core Apartment",
+    "year": "2026",
+    "description": "Urban Apartment Interior",
+    "href": "/projects/core-apartment",
+    "src": "https://framerusercontent.com/images/XlRDsk7LPnWOy4Xhw4eoGb3Kys.jpg?width=5824&height=3264",
+    "srcset": "https://framerusercontent.com/images/XlRDsk7LPnWOy4Xhw4eoGb3Kys.jpg?scale-down-to=512&width=5824&height=3264 512w,https://framerusercontent.com/images/XlRDsk7LPnWOy4Xhw4eoGb3Kys.jpg?scale-down-to=1024&width=5824&height=3264 1024w,https://framerusercontent.com/images/XlRDsk7LPnWOy4Xhw4eoGb3Kys.jpg?scale-down-to=2048&width=5824&height=3264 2048w,https://framerusercontent.com/images/XlRDsk7LPnWOy4Xhw4eoGb3Kys.jpg?scale-down-to=4096&width=5824&height=3264 4096w,https://framerusercontent.com/images/XlRDsk7LPnWOy4Xhw4eoGb3Kys.jpg?width=5824&height=3264 5824w",
+    "width": 5824,
+    "height": 3264,
+    "size": "wide"
+  },
+  {
+    "name": "Horizon Villa",
+    "year": "2026",
+    "description": "Urban Apartment Interior",
+    "href": "/projects/horizon-villa",
+    "src": "https://framerusercontent.com/images/YbAB2Zbkg9jLtj34VXnRPCPs5LA.jpg?width=5824&height=3264",
+    "srcset": "https://framerusercontent.com/images/YbAB2Zbkg9jLtj34VXnRPCPs5LA.jpg?scale-down-to=512&width=5824&height=3264 512w,https://framerusercontent.com/images/YbAB2Zbkg9jLtj34VXnRPCPs5LA.jpg?scale-down-to=1024&width=5824&height=3264 1024w,https://framerusercontent.com/images/YbAB2Zbkg9jLtj34VXnRPCPs5LA.jpg?scale-down-to=2048&width=5824&height=3264 2048w,https://framerusercontent.com/images/YbAB2Zbkg9jLtj34VXnRPCPs5LA.jpg?scale-down-to=4096&width=5824&height=3264 4096w,https://framerusercontent.com/images/YbAB2Zbkg9jLtj34VXnRPCPs5LA.jpg?width=5824&height=3264 5824w",
+    "width": 5824,
+    "height": 3264,
+    "size": "small"
+  },
+  {
+    "name": "Linear Workspace",
+    "year": "2026",
+    "description": "Urban Apartment Interior",
+    "href": "/projects/linear-workspace",
+    "src": "https://framerusercontent.com/images/e8xozRZiErMlhLQSztV5ZhuoK0.jpg?width=7280&height=4080",
+    "srcset": "https://framerusercontent.com/images/e8xozRZiErMlhLQSztV5ZhuoK0.jpg?scale-down-to=512&width=7280&height=4080 512w,https://framerusercontent.com/images/e8xozRZiErMlhLQSztV5ZhuoK0.jpg?scale-down-to=1024&width=7280&height=4080 1024w,https://framerusercontent.com/images/e8xozRZiErMlhLQSztV5ZhuoK0.jpg?scale-down-to=2048&width=7280&height=4080 2048w,https://framerusercontent.com/images/e8xozRZiErMlhLQSztV5ZhuoK0.jpg?scale-down-to=4096&width=7280&height=4080 4096w,https://framerusercontent.com/images/e8xozRZiErMlhLQSztV5ZhuoK0.jpg?width=7280&height=4080 7280w",
+    "width": 7280,
+    "height": 4080,
+    "size": "small"
+  },
+  {
+    "name": "Studio Minimal",
+    "year": "2026",
+    "description": "Urban Apartment Interior",
+    "href": "/projects/studio-minimal",
+    "src": "https://framerusercontent.com/images/ONYz4iIYbtdBfWvjug3Cjbwk.jpg?width=6067&height=3467",
+    "srcset": "https://framerusercontent.com/images/ONYz4iIYbtdBfWvjug3Cjbwk.jpg?scale-down-to=512&width=6067&height=3467 512w,https://framerusercontent.com/images/ONYz4iIYbtdBfWvjug3Cjbwk.jpg?scale-down-to=1024&width=6067&height=3467 1024w,https://framerusercontent.com/images/ONYz4iIYbtdBfWvjug3Cjbwk.jpg?scale-down-to=2048&width=6067&height=3467 2048w,https://framerusercontent.com/images/ONYz4iIYbtdBfWvjug3Cjbwk.jpg?scale-down-to=4096&width=6067&height=3467 4096w,https://framerusercontent.com/images/ONYz4iIYbtdBfWvjug3Cjbwk.jpg?width=6067&height=3467 6067w",
+    "width": 6067,
+    "height": 3467,
+    "size": "wide"
+  },
+  {
+    "name": "Concrete House",
+    "year": "2026",
+    "description": "Urban Apartment Interior",
+    "href": "/projects/concrete-house",
+    "src": "https://framerusercontent.com/images/qgkeTd2DmO7jPFnL7lN5AdwGn0Q.jpg?width=1344&height=768",
+    "srcset": "https://framerusercontent.com/images/qgkeTd2DmO7jPFnL7lN5AdwGn0Q.jpg?scale-down-to=512&width=1344&height=768 512w,https://framerusercontent.com/images/qgkeTd2DmO7jPFnL7lN5AdwGn0Q.jpg?scale-down-to=1024&width=1344&height=768 1024w,https://framerusercontent.com/images/qgkeTd2DmO7jPFnL7lN5AdwGn0Q.jpg?width=1344&height=768 1344w",
+    "width": 1344,
+    "height": 768,
+    "size": "last"
+  }
+]

@@ -1,0 +1,428 @@
+{
+  "archive": {
+    "hero": {
+      "heading": "A collection of spaces defined by simplicity and intention.",
+      "scrollHint": "(scroll down)",
+      "image": {
+        "src": "https://framerusercontent.com/images/xoTLEWkB0Af2Gg3yUnJSB0MyU.jpg?width=5824&height=3264",
+        "srcset": "https://framerusercontent.com/images/xoTLEWkB0Af2Gg3yUnJSB0MyU.jpg?scale-down-to=512&width=5824&height=3264 512w,https://framerusercontent.com/images/xoTLEWkB0Af2Gg3yUnJSB0MyU.jpg?scale-down-to=1024&width=5824&height=3264 1024w,https://framerusercontent.com/images/xoTLEWkB0Af2Gg3yUnJSB0MyU.jpg?scale-down-to=2048&width=5824&height=3264 2048w,https://framerusercontent.com/images/xoTLEWkB0Af2Gg3yUnJSB0MyU.jpg?scale-down-to=4096&width=5824&height=3264 4096w,https://framerusercontent.com/images/xoTLEWkB0Af2Gg3yUnJSB0MyU.jpg?width=5824&height=3264 5824w",
+        "alt": "white ceramic sink beside window",
+        "width": 5824,
+        "height": 3264
+      }
+    },
+    "badge": "Projects",
+    "title": "All Projects",
+    "intro": "Every space has its own character, shaped by thoughtful design.",
+    "projects": [
+      {
+        "slug": "core-apartment",
+        "name": "Core Apartment",
+        "year": "2026",
+        "description": "Urban Apartment Interior",
+        "href": "/projects/core-apartment",
+        "src": "https://framerusercontent.com/images/XlRDsk7LPnWOy4Xhw4eoGb3Kys.jpg?width=5824&height=3264",
+        "srcset": "https://framerusercontent.com/images/XlRDsk7LPnWOy4Xhw4eoGb3Kys.jpg?scale-down-to=512&width=5824&height=3264 512w,https://framerusercontent.com/images/XlRDsk7LPnWOy4Xhw4eoGb3Kys.jpg?scale-down-to=1024&width=5824&height=3264 1024w,https://framerusercontent.com/images/XlRDsk7LPnWOy4Xhw4eoGb3Kys.jpg?scale-down-to=2048&width=5824&height=3264 2048w,https://framerusercontent.com/images/XlRDsk7LPnWOy4Xhw4eoGb3Kys.jpg?scale-down-to=4096&width=5824&height=3264 4096w,https://framerusercontent.com/images/XlRDsk7LPnWOy4Xhw4eoGb3Kys.jpg?width=5824&height=3264 5824w",
+        "width": 5824,
+        "height": 3264,
+        "size": "small"
+      },
+      {
+        "slug": "horizon-villa",
+        "name": "Horizon Villa",
+        "year": "2026",
+        "description": "Urban Apartment Interior",
+        "href": "/projects/horizon-villa",
+        "src": "https://framerusercontent.com/images/YbAB2Zbkg9jLtj34VXnRPCPs5LA.jpg?width=5824&height=3264",
+        "srcset": "https://framerusercontent.com/images/YbAB2Zbkg9jLtj34VXnRPCPs5LA.jpg?scale-down-to=512&width=5824&height=3264 512w,https://framerusercontent.com/images/YbAB2Zbkg9jLtj34VXnRPCPs5LA.jpg?scale-down-to=1024&width=5824&height=3264 1024w,https://framerusercontent.com/images/YbAB2Zbkg9jLtj34VXnRPCPs5LA.jpg?scale-down-to=2048&width=5824&height=3264 2048w,https://framerusercontent.com/images/YbAB2Zbkg9jLtj34VXnRPCPs5LA.jpg?scale-down-to=4096&width=5824&height=3264 4096w,https://framerusercontent.com/images/YbAB2Zbkg9jLtj34VXnRPCPs5LA.jpg?width=5824&height=3264 5824w",
+        "width": 5824,
+        "height": 3264,
+        "size": "wide"
+      },
+      {
+        "slug": "linear-workspace",
+        "name": "Linear Workspace",
+        "year": "2026",
+        "description": "Urban Apartment Interior",
+        "href": "/projects/linear-workspace",
+        "src": "https://framerusercontent.com/images/e8xozRZiErMlhLQSztV5ZhuoK0.jpg?width=7280&height=4080",
+        "srcset": "https://framerusercontent.com/images/e8xozRZiErMlhLQSztV5ZhuoK0.jpg?scale-down-to=512&width=7280&height=4080 512w,https://framerusercontent.com/images/e8xozRZiErMlhLQSztV5ZhuoK0.jpg?scale-down-to=1024&width=7280&height=4080 1024w,https://framerusercontent.com/images/e8xozRZiErMlhLQSztV5ZhuoK0.jpg?scale-down-to=2048&width=7280&height=4080 2048w,https://framerusercontent.com/images/e8xozRZiErMlhLQSztV5ZhuoK0.jpg?scale-down-to=4096&width=7280&height=4080 4096w,https://framerusercontent.com/images/e8xozRZiErMlhLQSztV5ZhuoK0.jpg?width=7280&height=4080 7280w",
+        "width": 7280,
+        "height": 4080,
+        "size": "wide"
+      },
+      {
+        "slug": "studio-minimal",
+        "name": "Studio Minimal",
+        "year": "2026",
+        "description": "Urban Apartment Interior",
+        "href": "/projects/studio-minimal",
+        "src": "https://framerusercontent.com/images/ONYz4iIYbtdBfWvjug3Cjbwk.jpg?width=6067&height=3467",
+        "srcset": "https://framerusercontent.com/images/ONYz4iIYbtdBfWvjug3Cjbwk.jpg?scale-down-to=512&width=6067&height=3467 512w,https://framerusercontent.com/images/ONYz4iIYbtdBfWvjug3Cjbwk.jpg?scale-down-to=1024&width=6067&height=3467 1024w,https://framerusercontent.com/images/ONYz4iIYbtdBfWvjug3Cjbwk.jpg?scale-down-to=2048&width=6067&height=3467 2048w,https://framerusercontent.com/images/ONYz4iIYbtdBfWvjug3Cjbwk.jpg?scale-down-to=4096&width=6067&height=3467 4096w,https://framerusercontent.com/images/ONYz4iIYbtdBfWvjug3Cjbwk.jpg?width=6067&height=3467 6067w",
+        "width": 6067,
+        "height": 3467,
+        "size": "small"
+      },
+      {
+        "slug": "concrete-house",
+        "name": "Concrete House",
+        "year": "2026",
+        "description": "Urban Apartment Interior",
+        "href": "/projects/concrete-house",
+        "src": "https://framerusercontent.com/images/qgkeTd2DmO7jPFnL7lN5AdwGn0Q.jpg?width=1344&height=768",
+        "srcset": "https://framerusercontent.com/images/qgkeTd2DmO7jPFnL7lN5AdwGn0Q.jpg?scale-down-to=512&width=1344&height=768 512w,https://framerusercontent.com/images/qgkeTd2DmO7jPFnL7lN5AdwGn0Q.jpg?scale-down-to=1024&width=1344&height=768 1024w,https://framerusercontent.com/images/qgkeTd2DmO7jPFnL7lN5AdwGn0Q.jpg?width=1344&height=768 1344w",
+        "width": 1344,
+        "height": 768,
+        "size": "small"
+      },
+      {
+        "slug": "axis-office",
+        "name": "Axis Office",
+        "year": "2026",
+        "description": "Urban Apartment Interior",
+        "href": "/projects/axis-office",
+        "src": "https://framerusercontent.com/images/6ltlDd0rq7brBmSRfKk8p6hccDk.png?width=1344&height=768",
+        "srcset": "https://framerusercontent.com/images/6ltlDd0rq7brBmSRfKk8p6hccDk.png?scale-down-to=512&width=1344&height=768 512w,https://framerusercontent.com/images/6ltlDd0rq7brBmSRfKk8p6hccDk.png?scale-down-to=1024&width=1344&height=768 1024w,https://framerusercontent.com/images/6ltlDd0rq7brBmSRfKk8p6hccDk.png?width=1344&height=768 1344w",
+        "width": 1344,
+        "height": 768,
+        "size": "wide"
+      },
+      {
+        "slug": "urban-residence",
+        "name": "Urban Residence",
+        "year": "2026",
+        "description": "Urban Apartment Interior",
+        "href": "/projects/urban-residence",
+        "src": "https://framerusercontent.com/images/WSaXDUpv8AhBTWyQ4iK8Qhzfo.jpg?width=5824&height=3264",
+        "srcset": "https://framerusercontent.com/images/WSaXDUpv8AhBTWyQ4iK8Qhzfo.jpg?scale-down-to=512&width=5824&height=3264 512w,https://framerusercontent.com/images/WSaXDUpv8AhBTWyQ4iK8Qhzfo.jpg?scale-down-to=1024&width=5824&height=3264 1024w,https://framerusercontent.com/images/WSaXDUpv8AhBTWyQ4iK8Qhzfo.jpg?scale-down-to=2048&width=5824&height=3264 2048w,https://framerusercontent.com/images/WSaXDUpv8AhBTWyQ4iK8Qhzfo.jpg?scale-down-to=4096&width=5824&height=3264 4096w,https://framerusercontent.com/images/WSaXDUpv8AhBTWyQ4iK8Qhzfo.jpg?width=5824&height=3264 5824w",
+        "width": 5824,
+        "height": 3264,
+        "size": "wide"
+      }
+    ]
+  },
+  "details": {
+    "core-apartment": {
+      "slug": "core-apartment",
+      "name": "Core Apartment",
+      "subtitle": "An urban apartment focused on clarity, comfort, and functional living.",
+      "year": "2026",
+      "service": "Interior Design",
+      "duration": "4 Months",
+      "budget": "$20k-$30k",
+      "overview": "The villa delivers a refined living experience that blends architecture with nature. The result is a space that feels open, balanced, and deeply connected to its environment.",
+      "constraints": "Existing structural elements limited layout flexibility, requiring adaptive planning and creative solutions to optimize space.",
+      "outcome": "The final design achieves a calm and comfortable atmosphere that supports everyday living. Through careful detailing and material consistency, the apartment feels both practical and visually refined.",
+      "images": [
+        {
+          "src": "https://framerusercontent.com/images/cGmPOFa961dSfvEENvkQjOU1ZE.jpg?width=3400&height=2267",
+          "srcset": "https://framerusercontent.com/images/cGmPOFa961dSfvEENvkQjOU1ZE.jpg?scale-down-to=512&width=3400&height=2267 512w,https://framerusercontent.com/images/cGmPOFa961dSfvEENvkQjOU1ZE.jpg?scale-down-to=1024&width=3400&height=2267 1024w,https://framerusercontent.com/images/cGmPOFa961dSfvEENvkQjOU1ZE.jpg?scale-down-to=2048&width=3400&height=2267 2048w,https://framerusercontent.com/images/cGmPOFa961dSfvEENvkQjOU1ZE.jpg?width=3400&height=2267 3400w",
+          "alt": "Spacious bedroom with a fireplace and large bed.",
+          "width": 3400,
+          "height": 2267
+        },
+        {
+          "src": "https://framerusercontent.com/images/NFaP9CZaQecfzSpMdPd0i00wlSA.jpg?width=2800&height=4096",
+          "srcset": "https://framerusercontent.com/images/NFaP9CZaQecfzSpMdPd0i00wlSA.jpg?scale-down-to=1024&width=2800&height=4096 700w,https://framerusercontent.com/images/NFaP9CZaQecfzSpMdPd0i00wlSA.jpg?scale-down-to=2048&width=2800&height=4096 1400w,https://framerusercontent.com/images/NFaP9CZaQecfzSpMdPd0i00wlSA.jpg?width=2800&height=4096 2800w",
+          "alt": "black and brown wooden table with chairs",
+          "width": 2800,
+          "height": 4096
+        },
+        {
+          "src": "https://framerusercontent.com/images/qxPZVceZjYSICHdTV0pMoIApAo.jpg?width=3584&height=5376",
+          "srcset": "https://framerusercontent.com/images/qxPZVceZjYSICHdTV0pMoIApAo.jpg?scale-down-to=1024&width=3584&height=5376 682w,https://framerusercontent.com/images/qxPZVceZjYSICHdTV0pMoIApAo.jpg?scale-down-to=2048&width=3584&height=5376 1365w,https://framerusercontent.com/images/qxPZVceZjYSICHdTV0pMoIApAo.jpg?scale-down-to=4096&width=3584&height=5376 2730w,https://framerusercontent.com/images/qxPZVceZjYSICHdTV0pMoIApAo.jpg?width=3584&height=5376 3584w",
+          "alt": "Ancient stone building with a column and balcony",
+          "width": 3584,
+          "height": 5376
+        },
+        {
+          "src": "https://framerusercontent.com/images/atvVTVsHWE8IJ4QMQCEE0YUMo2M.jpg?width=5472&height=3648",
+          "srcset": "https://framerusercontent.com/images/atvVTVsHWE8IJ4QMQCEE0YUMo2M.jpg?scale-down-to=512&width=5472&height=3648 512w,https://framerusercontent.com/images/atvVTVsHWE8IJ4QMQCEE0YUMo2M.jpg?scale-down-to=1024&width=5472&height=3648 1024w,https://framerusercontent.com/images/atvVTVsHWE8IJ4QMQCEE0YUMo2M.jpg?scale-down-to=2048&width=5472&height=3648 2048w,https://framerusercontent.com/images/atvVTVsHWE8IJ4QMQCEE0YUMo2M.jpg?scale-down-to=4096&width=5472&height=3648 4096w,https://framerusercontent.com/images/atvVTVsHWE8IJ4QMQCEE0YUMo2M.jpg?width=5472&height=3648 5472w",
+          "alt": "white mattress beside sectional sofa",
+          "width": 5472,
+          "height": 3648
+        }
+      ],
+      "related": [
+        "horizon-villa",
+        "urban-residence"
+      ]
+    },
+    "horizon-villa": {
+      "slug": "horizon-villa",
+      "name": "Horizon Villa",
+      "subtitle": "A contemporary villa designed to frame views and connect with nature.",
+      "year": "2026",
+      "service": "Architecture + Interior",
+      "duration": "10 Months",
+      "budget": "€250K – €400K",
+      "overview": "A luxury residential villa designed to frame expansive views while maintaining a strong connection to its surroundings. The architecture emphasizes openness, natural materials, and a seamless indoor-outdoor relationship.",
+      "constraints": "Site orientation, climate, and environmental factors influenced the spatial layout and material choices. The design required careful integration with the landscape.",
+      "outcome": "The villa delivers a refined living experience that blends architecture with nature. The result is a space that feels open, balanced, and deeply connected to its environment.",
+      "images": [
+        {
+          "src": "https://framerusercontent.com/images/ZQ5yU2MMzhacIHhNUbaMva2CSPM.jpg?width=5376&height=3520",
+          "srcset": "https://framerusercontent.com/images/ZQ5yU2MMzhacIHhNUbaMva2CSPM.jpg?scale-down-to=512&width=5376&height=3520 512w,https://framerusercontent.com/images/ZQ5yU2MMzhacIHhNUbaMva2CSPM.jpg?scale-down-to=1024&width=5376&height=3520 1024w,https://framerusercontent.com/images/ZQ5yU2MMzhacIHhNUbaMva2CSPM.jpg?scale-down-to=2048&width=5376&height=3520 2048w,https://framerusercontent.com/images/ZQ5yU2MMzhacIHhNUbaMva2CSPM.jpg?scale-down-to=4096&width=5376&height=3520 4096w,https://framerusercontent.com/images/ZQ5yU2MMzhacIHhNUbaMva2CSPM.jpg?width=5376&height=3520 5376w",
+          "alt": "Spacious bedroom with a fireplace and large bed.",
+          "width": 5376,
+          "height": 3520
+        },
+        {
+          "src": "https://framerusercontent.com/images/5OcGv4GQxdqceIf2UdkPo8tM8c4.jpg?width=5376&height=3584",
+          "srcset": "https://framerusercontent.com/images/5OcGv4GQxdqceIf2UdkPo8tM8c4.jpg?scale-down-to=512&width=5376&height=3584 512w,https://framerusercontent.com/images/5OcGv4GQxdqceIf2UdkPo8tM8c4.jpg?scale-down-to=1024&width=5376&height=3584 1024w,https://framerusercontent.com/images/5OcGv4GQxdqceIf2UdkPo8tM8c4.jpg?scale-down-to=2048&width=5376&height=3584 2048w,https://framerusercontent.com/images/5OcGv4GQxdqceIf2UdkPo8tM8c4.jpg?scale-down-to=4096&width=5376&height=3584 4096w,https://framerusercontent.com/images/5OcGv4GQxdqceIf2UdkPo8tM8c4.jpg?width=5376&height=3584 5376w",
+          "alt": "black and brown wooden table with chairs",
+          "width": 5376,
+          "height": 3584
+        },
+        {
+          "src": "https://framerusercontent.com/images/cV9VvvDVTLHL3sWhSk2pB9LOo.jpg?width=5504&height=3072",
+          "srcset": "https://framerusercontent.com/images/cV9VvvDVTLHL3sWhSk2pB9LOo.jpg?scale-down-to=512&width=5504&height=3072 512w,https://framerusercontent.com/images/cV9VvvDVTLHL3sWhSk2pB9LOo.jpg?scale-down-to=1024&width=5504&height=3072 1024w,https://framerusercontent.com/images/cV9VvvDVTLHL3sWhSk2pB9LOo.jpg?scale-down-to=2048&width=5504&height=3072 2048w,https://framerusercontent.com/images/cV9VvvDVTLHL3sWhSk2pB9LOo.jpg?scale-down-to=4096&width=5504&height=3072 4096w,https://framerusercontent.com/images/cV9VvvDVTLHL3sWhSk2pB9LOo.jpg?width=5504&height=3072 5504w",
+          "alt": "Ancient stone building with a column and balcony",
+          "width": 5504,
+          "height": 3072
+        },
+        {
+          "src": "https://framerusercontent.com/images/clGhW6t0hCSGGweGYrb6HPQiAuM.jpg?width=3000&height=2000",
+          "srcset": "https://framerusercontent.com/images/clGhW6t0hCSGGweGYrb6HPQiAuM.jpg?scale-down-to=512&width=3000&height=2000 512w,https://framerusercontent.com/images/clGhW6t0hCSGGweGYrb6HPQiAuM.jpg?scale-down-to=1024&width=3000&height=2000 1024w,https://framerusercontent.com/images/clGhW6t0hCSGGweGYrb6HPQiAuM.jpg?scale-down-to=2048&width=3000&height=2000 2048w,https://framerusercontent.com/images/clGhW6t0hCSGGweGYrb6HPQiAuM.jpg?width=3000&height=2000 3000w",
+          "alt": "white mattress beside sectional sofa",
+          "width": 3000,
+          "height": 2000
+        }
+      ],
+      "related": [
+        "linear-workspace",
+        "core-apartment"
+      ]
+    },
+    "linear-workspace": {
+      "slug": "linear-workspace",
+      "name": "Linear Workspace",
+      "subtitle": "A contemporary villa designed to frame views and connect with nature.",
+      "year": "2026",
+      "service": "Interior Architecture",
+      "duration": "6 Months",
+      "budget": "€90K – €140K",
+      "overview": "An open-plan workspace organized along a linear layout to enhance movement, visibility, and collaboration. The design uses clean geometry and consistent materials to create a unified working environment.",
+      "constraints": "Maintaining spatial flow while defining functional zones required precise alignment and careful planning. The challenge was to ensure flexibility without losing structure.",
+      "outcome": "The workspace achieves a seamless balance between openness and organization. The linear design improves efficiency while maintaining a calm and cohesive atmosphere.",
+      "images": [
+        {
+          "src": "https://framerusercontent.com/images/62oPSOqTRLm8fpTv9mc5X6QUI.jpg?width=7280&height=4080",
+          "srcset": "https://framerusercontent.com/images/62oPSOqTRLm8fpTv9mc5X6QUI.jpg?scale-down-to=512&width=7280&height=4080 512w,https://framerusercontent.com/images/62oPSOqTRLm8fpTv9mc5X6QUI.jpg?scale-down-to=1024&width=7280&height=4080 1024w,https://framerusercontent.com/images/62oPSOqTRLm8fpTv9mc5X6QUI.jpg?scale-down-to=2048&width=7280&height=4080 2048w,https://framerusercontent.com/images/62oPSOqTRLm8fpTv9mc5X6QUI.jpg?scale-down-to=4096&width=7280&height=4080 4096w,https://framerusercontent.com/images/62oPSOqTRLm8fpTv9mc5X6QUI.jpg?width=7280&height=4080 7280w",
+          "alt": "Spacious bedroom with a fireplace and large bed.",
+          "width": 7280,
+          "height": 4080
+        },
+        {
+          "src": "https://framerusercontent.com/images/z5Uwq1f5dq2dqaOPEAoIvpJUd4.jpg?width=4080&height=7280",
+          "srcset": "https://framerusercontent.com/images/z5Uwq1f5dq2dqaOPEAoIvpJUd4.jpg?scale-down-to=1024&width=4080&height=7280 573w,https://framerusercontent.com/images/z5Uwq1f5dq2dqaOPEAoIvpJUd4.jpg?scale-down-to=2048&width=4080&height=7280 1147w,https://framerusercontent.com/images/z5Uwq1f5dq2dqaOPEAoIvpJUd4.jpg?scale-down-to=4096&width=4080&height=7280 2295w,https://framerusercontent.com/images/z5Uwq1f5dq2dqaOPEAoIvpJUd4.jpg?width=4080&height=7280 4080w",
+          "alt": "black and brown wooden table with chairs",
+          "width": 4080,
+          "height": 7280
+        },
+        {
+          "src": "https://framerusercontent.com/images/w2zCjedF4aQ4FYMJd0HWGWKgSb8.jpg?width=4080&height=7280",
+          "srcset": "https://framerusercontent.com/images/w2zCjedF4aQ4FYMJd0HWGWKgSb8.jpg?scale-down-to=1024&width=4080&height=7280 573w,https://framerusercontent.com/images/w2zCjedF4aQ4FYMJd0HWGWKgSb8.jpg?scale-down-to=2048&width=4080&height=7280 1147w,https://framerusercontent.com/images/w2zCjedF4aQ4FYMJd0HWGWKgSb8.jpg?scale-down-to=4096&width=4080&height=7280 2295w,https://framerusercontent.com/images/w2zCjedF4aQ4FYMJd0HWGWKgSb8.jpg?width=4080&height=7280 4080w",
+          "alt": "Ancient stone building with a column and balcony",
+          "width": 4080,
+          "height": 7280
+        },
+        {
+          "src": "https://framerusercontent.com/images/cRuOveJKJWxvT3PReCJhoSyupWw.jpg?width=7280&height=4080",
+          "srcset": "https://framerusercontent.com/images/cRuOveJKJWxvT3PReCJhoSyupWw.jpg?scale-down-to=512&width=7280&height=4080 512w,https://framerusercontent.com/images/cRuOveJKJWxvT3PReCJhoSyupWw.jpg?scale-down-to=1024&width=7280&height=4080 1024w,https://framerusercontent.com/images/cRuOveJKJWxvT3PReCJhoSyupWw.jpg?scale-down-to=2048&width=7280&height=4080 2048w,https://framerusercontent.com/images/cRuOveJKJWxvT3PReCJhoSyupWw.jpg?scale-down-to=4096&width=7280&height=4080 4096w,https://framerusercontent.com/images/cRuOveJKJWxvT3PReCJhoSyupWw.jpg?width=7280&height=4080 7280w",
+          "alt": "white mattress beside sectional sofa",
+          "width": 7280,
+          "height": 4080
+        }
+      ],
+      "related": [
+        "studio-minimal",
+        "horizon-villa"
+      ]
+    },
+    "studio-minimal": {
+      "slug": "studio-minimal",
+      "name": "Studio Minimal",
+      "subtitle": "A compact living space designed with simplicity and efficiency.",
+      "year": "2026",
+      "service": "Interior Design",
+      "duration": "3 Months",
+      "budget": "€30K – €50K",
+      "overview": "A compact living space designed to maximize functionality through efficient planning and minimal detailing. The project focuses on clarity, simplicity, and intelligent use of space to support modern urban living.",
+      "constraints": "The limited area required multifunctional solutions and careful zoning to avoid clutter. Storage, circulation, and usability were key challenges addressed through thoughtful design.",
+      "outcome": "The final space achieves a balance between efficiency and aesthetics, offering a clean and highly functional environment. Every element contributes to a sense of order and usability without compromising visual simplicity.",
+      "images": [
+        {
+          "src": "https://framerusercontent.com/images/xoTLEWkB0Af2Gg3yUnJSB0MyU.jpg?width=5824&height=3264",
+          "srcset": "https://framerusercontent.com/images/xoTLEWkB0Af2Gg3yUnJSB0MyU.jpg?scale-down-to=512&width=5824&height=3264 512w,https://framerusercontent.com/images/xoTLEWkB0Af2Gg3yUnJSB0MyU.jpg?scale-down-to=1024&width=5824&height=3264 1024w,https://framerusercontent.com/images/xoTLEWkB0Af2Gg3yUnJSB0MyU.jpg?scale-down-to=2048&width=5824&height=3264 2048w,https://framerusercontent.com/images/xoTLEWkB0Af2Gg3yUnJSB0MyU.jpg?scale-down-to=4096&width=5824&height=3264 4096w,https://framerusercontent.com/images/xoTLEWkB0Af2Gg3yUnJSB0MyU.jpg?width=5824&height=3264 5824w",
+          "alt": "Spacious bedroom with a fireplace and large bed.",
+          "width": 5824,
+          "height": 3264
+        },
+        {
+          "src": "https://framerusercontent.com/images/6YNhBB5sTQAGFAijMG3mj4DVlgg.jpg?width=10000&height=10000",
+          "srcset": "https://framerusercontent.com/images/6YNhBB5sTQAGFAijMG3mj4DVlgg.jpg?scale-down-to=512&width=10000&height=10000 512w,https://framerusercontent.com/images/6YNhBB5sTQAGFAijMG3mj4DVlgg.jpg?scale-down-to=1024&width=10000&height=10000 1024w,https://framerusercontent.com/images/6YNhBB5sTQAGFAijMG3mj4DVlgg.jpg?scale-down-to=2048&width=10000&height=10000 2048w,https://framerusercontent.com/images/6YNhBB5sTQAGFAijMG3mj4DVlgg.jpg?scale-down-to=4096&width=10000&height=10000 4096w,https://framerusercontent.com/images/6YNhBB5sTQAGFAijMG3mj4DVlgg.jpg?width=10000&height=10000 10000w",
+          "alt": "black and brown wooden table with chairs",
+          "width": 10000,
+          "height": 10000
+        },
+        {
+          "src": "https://framerusercontent.com/images/E6UacUakW972kX3ftl9CyVbiSg.jpg?width=3073&height=4610",
+          "srcset": "https://framerusercontent.com/images/E6UacUakW972kX3ftl9CyVbiSg.jpg?scale-down-to=1024&width=3073&height=4610 682w,https://framerusercontent.com/images/E6UacUakW972kX3ftl9CyVbiSg.jpg?scale-down-to=2048&width=3073&height=4610 1365w,https://framerusercontent.com/images/E6UacUakW972kX3ftl9CyVbiSg.jpg?scale-down-to=4096&width=3073&height=4610 2730w,https://framerusercontent.com/images/E6UacUakW972kX3ftl9CyVbiSg.jpg?width=3073&height=4610 3073w",
+          "alt": "Ancient stone building with a column and balcony",
+          "width": 3073,
+          "height": 4610
+        },
+        {
+          "src": "https://framerusercontent.com/images/SZeGC9QaS5o75310oEPwg0rBU.jpg?width=5824&height=3264",
+          "srcset": "https://framerusercontent.com/images/SZeGC9QaS5o75310oEPwg0rBU.jpg?scale-down-to=512&width=5824&height=3264 512w,https://framerusercontent.com/images/SZeGC9QaS5o75310oEPwg0rBU.jpg?scale-down-to=1024&width=5824&height=3264 1024w,https://framerusercontent.com/images/SZeGC9QaS5o75310oEPwg0rBU.jpg?scale-down-to=2048&width=5824&height=3264 2048w,https://framerusercontent.com/images/SZeGC9QaS5o75310oEPwg0rBU.jpg?scale-down-to=4096&width=5824&height=3264 4096w,https://framerusercontent.com/images/SZeGC9QaS5o75310oEPwg0rBU.jpg?width=5824&height=3264 5824w",
+          "alt": "white mattress beside sectional sofa",
+          "width": 5824,
+          "height": 3264
+        }
+      ],
+      "related": [
+        "concrete-house",
+        "linear-workspace"
+      ]
+    },
+    "concrete-house": {
+      "slug": "concrete-house",
+      "name": "Concrete House",
+      "subtitle": "A minimal architectural form shaped by raw material and natural light.",
+      "year": "2026",
+      "service": "Architecture",
+      "duration": "8 Months",
+      "budget": "€150K – €220K",
+      "overview": "This project explores minimal architectural expression through the use of raw concrete, natural light, and strong geometric forms. The design focuses on creating a balance between solidity and openness, allowing light and shadow to define the space.",
+      "constraints": "Material limitations and structural requirements played a significant role in shaping the design. The challenge was to maintain warmth and livability within a rigid material framework.",
+      "outcome": "The result is a bold yet refined architectural form that feels grounded and timeless. The interplay of materials and light creates a strong spatial identity while maintaining comfort and functionality.",
+      "images": [
+        {
+          "src": "https://framerusercontent.com/images/B1xMhZwG4JM1iLFUqmYcYuZOYw.jpg?width=5824&height=3264",
+          "srcset": "https://framerusercontent.com/images/B1xMhZwG4JM1iLFUqmYcYuZOYw.jpg?scale-down-to=512&width=5824&height=3264 512w,https://framerusercontent.com/images/B1xMhZwG4JM1iLFUqmYcYuZOYw.jpg?scale-down-to=1024&width=5824&height=3264 1024w,https://framerusercontent.com/images/B1xMhZwG4JM1iLFUqmYcYuZOYw.jpg?scale-down-to=2048&width=5824&height=3264 2048w,https://framerusercontent.com/images/B1xMhZwG4JM1iLFUqmYcYuZOYw.jpg?scale-down-to=4096&width=5824&height=3264 4096w,https://framerusercontent.com/images/B1xMhZwG4JM1iLFUqmYcYuZOYw.jpg?width=5824&height=3264 5824w",
+          "alt": "Spacious bedroom with a fireplace and large bed.",
+          "width": 5824,
+          "height": 3264
+        },
+        {
+          "src": "https://framerusercontent.com/images/nGfS6vb2gVNIOa8ehc8uKdVQjng.jpg?width=3264&height=5824",
+          "srcset": "https://framerusercontent.com/images/nGfS6vb2gVNIOa8ehc8uKdVQjng.jpg?scale-down-to=1024&width=3264&height=5824 573w,https://framerusercontent.com/images/nGfS6vb2gVNIOa8ehc8uKdVQjng.jpg?scale-down-to=2048&width=3264&height=5824 1147w,https://framerusercontent.com/images/nGfS6vb2gVNIOa8ehc8uKdVQjng.jpg?scale-down-to=4096&width=3264&height=5824 2295w,https://framerusercontent.com/images/nGfS6vb2gVNIOa8ehc8uKdVQjng.jpg?width=3264&height=5824 3264w",
+          "alt": "black and brown wooden table with chairs",
+          "width": 3264,
+          "height": 5824
+        },
+        {
+          "src": "https://framerusercontent.com/images/7GFOyEotTKMKaJNMRMyTnq932c.jpg?width=3584&height=5376",
+          "srcset": "https://framerusercontent.com/images/7GFOyEotTKMKaJNMRMyTnq932c.jpg?scale-down-to=1024&width=3584&height=5376 682w,https://framerusercontent.com/images/7GFOyEotTKMKaJNMRMyTnq932c.jpg?scale-down-to=2048&width=3584&height=5376 1365w,https://framerusercontent.com/images/7GFOyEotTKMKaJNMRMyTnq932c.jpg?scale-down-to=4096&width=3584&height=5376 2730w,https://framerusercontent.com/images/7GFOyEotTKMKaJNMRMyTnq932c.jpg?width=3584&height=5376 3584w",
+          "alt": "Ancient stone building with a column and balcony",
+          "width": 3584,
+          "height": 5376
+        },
+        {
+          "src": "https://framerusercontent.com/images/FlmjWQlti3ZCigBZ0W0ulrp0bE.jpg?width=7000&height=4583",
+          "srcset": "https://framerusercontent.com/images/FlmjWQlti3ZCigBZ0W0ulrp0bE.jpg?scale-down-to=512&width=7000&height=4583 512w,https://framerusercontent.com/images/FlmjWQlti3ZCigBZ0W0ulrp0bE.jpg?scale-down-to=1024&width=7000&height=4583 1024w,https://framerusercontent.com/images/FlmjWQlti3ZCigBZ0W0ulrp0bE.jpg?scale-down-to=2048&width=7000&height=4583 2048w,https://framerusercontent.com/images/FlmjWQlti3ZCigBZ0W0ulrp0bE.jpg?scale-down-to=4096&width=7000&height=4583 4096w,https://framerusercontent.com/images/FlmjWQlti3ZCigBZ0W0ulrp0bE.jpg?width=7000&height=4583 7000w",
+          "alt": "white mattress beside sectional sofa",
+          "width": 7000,
+          "height": 4583
+        }
+      ],
+      "related": [
+        "axis-office",
+        "studio-minimal"
+      ]
+    },
+    "axis-office": {
+      "slug": "axis-office",
+      "name": "Axis Office",
+      "subtitle": "A structured workplace designed for clarity, focus, and collaboration.",
+      "year": "2026",
+      "service": "Interior Architecture",
+      "duration": "4 Months",
+      "budget": "€80K – €120K",
+      "overview": "A contemporary workplace designed to support productivity and collaboration through structured layouts and a clear material language. The design emphasizes openness, natural light, and functional zoning to create an efficient and comfortable working environment.",
+      "constraints": "The challenge was to balance collaborative areas with private workspaces within a limited footprint. Acoustic control, circulation, and flexibility were carefully addressed to maintain both efficiency and comfort.",
+      "outcome": "The final space delivers a functional and adaptable work environment that promotes focus and collaboration. Clean lines, consistent materials, and thoughtful planning result in a workplace that feels both professional and inviting.",
+      "images": [
+        {
+          "src": "https://framerusercontent.com/images/GitV4L2sVghHbKwNOkZR9Aoph0.jpg?width=4864&height=3328",
+          "srcset": "https://framerusercontent.com/images/GitV4L2sVghHbKwNOkZR9Aoph0.jpg?scale-down-to=512&width=4864&height=3328 512w,https://framerusercontent.com/images/GitV4L2sVghHbKwNOkZR9Aoph0.jpg?scale-down-to=1024&width=4864&height=3328 1024w,https://framerusercontent.com/images/GitV4L2sVghHbKwNOkZR9Aoph0.jpg?scale-down-to=2048&width=4864&height=3328 2048w,https://framerusercontent.com/images/GitV4L2sVghHbKwNOkZR9Aoph0.jpg?scale-down-to=4096&width=4864&height=3328 4096w,https://framerusercontent.com/images/GitV4L2sVghHbKwNOkZR9Aoph0.jpg?width=4864&height=3328 4864w",
+          "alt": "Spacious bedroom with a fireplace and large bed.",
+          "width": 4864,
+          "height": 3328
+        },
+        {
+          "src": "https://framerusercontent.com/images/PeVq56YEDwCwPWhczhHDxZI29oI.jpg?width=3328&height=4864",
+          "srcset": "https://framerusercontent.com/images/PeVq56YEDwCwPWhczhHDxZI29oI.jpg?scale-down-to=1024&width=3328&height=4864 700w,https://framerusercontent.com/images/PeVq56YEDwCwPWhczhHDxZI29oI.jpg?scale-down-to=2048&width=3328&height=4864 1401w,https://framerusercontent.com/images/PeVq56YEDwCwPWhczhHDxZI29oI.jpg?scale-down-to=4096&width=3328&height=4864 2802w,https://framerusercontent.com/images/PeVq56YEDwCwPWhczhHDxZI29oI.jpg?width=3328&height=4864 3328w",
+          "alt": "black and brown wooden table with chairs",
+          "width": 3328,
+          "height": 4864
+        },
+        {
+          "src": "https://framerusercontent.com/images/1gdu73GX8FNVjZ3Oa1mRJwDSCCo.jpg?width=4096&height=4096",
+          "srcset": "https://framerusercontent.com/images/1gdu73GX8FNVjZ3Oa1mRJwDSCCo.jpg?scale-down-to=512&width=4096&height=4096 512w,https://framerusercontent.com/images/1gdu73GX8FNVjZ3Oa1mRJwDSCCo.jpg?scale-down-to=1024&width=4096&height=4096 1024w,https://framerusercontent.com/images/1gdu73GX8FNVjZ3Oa1mRJwDSCCo.jpg?scale-down-to=2048&width=4096&height=4096 2048w,https://framerusercontent.com/images/1gdu73GX8FNVjZ3Oa1mRJwDSCCo.jpg?width=4096&height=4096 4096w",
+          "alt": "Ancient stone building with a column and balcony",
+          "width": 4096,
+          "height": 4096
+        },
+        {
+          "src": "https://framerusercontent.com/images/MQ2Kp70ZJOUxTSF6DOzFlFufg.jpg?width=4246&height=2905",
+          "srcset": "https://framerusercontent.com/images/MQ2Kp70ZJOUxTSF6DOzFlFufg.jpg?scale-down-to=512&width=4246&height=2905 512w,https://framerusercontent.com/images/MQ2Kp70ZJOUxTSF6DOzFlFufg.jpg?scale-down-to=1024&width=4246&height=2905 1024w,https://framerusercontent.com/images/MQ2Kp70ZJOUxTSF6DOzFlFufg.jpg?scale-down-to=2048&width=4246&height=2905 2048w,https://framerusercontent.com/images/MQ2Kp70ZJOUxTSF6DOzFlFufg.jpg?scale-down-to=4096&width=4246&height=2905 4096w,https://framerusercontent.com/images/MQ2Kp70ZJOUxTSF6DOzFlFufg.jpg?width=4246&height=2905 4246w",
+          "alt": "white mattress beside sectional sofa",
+          "width": 4246,
+          "height": 2905
+        }
+      ],
+      "related": [
+        "urban-residence",
+        "concrete-house"
+      ]
+    },
+    "urban-residence": {
+      "slug": "urban-residence",
+      "name": "Urban Residence",
+      "subtitle": "A refined residential space defined by light, balance, and material clarity.",
+      "year": "2026",
+      "service": "Interior Design",
+      "duration": "5 Months",
+      "budget": "€60K – €85K",
+      "overview": "The project focuses on creating a calm and functional residential space through balanced proportions, natural light, and a restrained material palette. Each element is carefully considered to maintain visual clarity while supporting everyday living.",
+      "constraints": "The design responds to spatial limitations and existing structural conditions, requiring careful planning to preserve openness and continuity. Circulation and layout efficiency were resolved to ensure a seamless experience across all areas.",
+      "outcome": "The result is a cohesive and refined environment that supports daily use while maintaining simplicity and material consistency. The space achieves a quiet balance between function, comfort, and visual clarity.",
+      "images": [
+        {
+          "src": "https://framerusercontent.com/images/WSaXDUpv8AhBTWyQ4iK8Qhzfo.jpg?width=5824&height=3264",
+          "srcset": "https://framerusercontent.com/images/WSaXDUpv8AhBTWyQ4iK8Qhzfo.jpg?scale-down-to=512&width=5824&height=3264 512w,https://framerusercontent.com/images/WSaXDUpv8AhBTWyQ4iK8Qhzfo.jpg?scale-down-to=1024&width=5824&height=3264 1024w,https://framerusercontent.com/images/WSaXDUpv8AhBTWyQ4iK8Qhzfo.jpg?scale-down-to=2048&width=5824&height=3264 2048w,https://framerusercontent.com/images/WSaXDUpv8AhBTWyQ4iK8Qhzfo.jpg?scale-down-to=4096&width=5824&height=3264 4096w,https://framerusercontent.com/images/WSaXDUpv8AhBTWyQ4iK8Qhzfo.jpg?width=5824&height=3264 5824w",
+          "alt": "Spacious bedroom with a fireplace and large bed.",
+          "width": 5824,
+          "height": 3264
+        },
+        {
+          "src": "https://framerusercontent.com/images/SbtDxzXWyOxlJW47DUTdqgV43lI.jpg?width=2296&height=3072",
+          "srcset": "https://framerusercontent.com/images/SbtDxzXWyOxlJW47DUTdqgV43lI.jpg?scale-down-to=1024&width=2296&height=3072 765w,https://framerusercontent.com/images/SbtDxzXWyOxlJW47DUTdqgV43lI.jpg?scale-down-to=2048&width=2296&height=3072 1530w,https://framerusercontent.com/images/SbtDxzXWyOxlJW47DUTdqgV43lI.jpg?width=2296&height=3072 2296w",
+          "alt": "black and brown wooden table with chairs",
+          "width": 2296,
+          "height": 3072
+        },
+        {
+          "src": "https://framerusercontent.com/images/V0FjLOaP8D96SXTTYXf2ifg6Wg.jpg?width=3584&height=5376",
+          "srcset": "https://framerusercontent.com/images/V0FjLOaP8D96SXTTYXf2ifg6Wg.jpg?scale-down-to=1024&width=3584&height=5376 682w,https://framerusercontent.com/images/V0FjLOaP8D96SXTTYXf2ifg6Wg.jpg?scale-down-to=2048&width=3584&height=5376 1365w,https://framerusercontent.com/images/V0FjLOaP8D96SXTTYXf2ifg6Wg.jpg?scale-down-to=4096&width=3584&height=5376 2730w,https://framerusercontent.com/images/V0FjLOaP8D96SXTTYXf2ifg6Wg.jpg?width=3584&height=5376 3584w",
+          "alt": "Ancient stone building with a column and balcony",
+          "width": 3584,
+          "height": 5376
+        },
+        {
+          "src": "https://framerusercontent.com/images/XlRDsk7LPnWOy4Xhw4eoGb3Kys.jpg?width=5824&height=3264",
+          "srcset": "https://framerusercontent.com/images/XlRDsk7LPnWOy4Xhw4eoGb3Kys.jpg?scale-down-to=512&width=5824&height=3264 512w,https://framerusercontent.com/images/XlRDsk7LPnWOy4Xhw4eoGb3Kys.jpg?scale-down-to=1024&width=5824&height=3264 1024w,https://framerusercontent.com/images/XlRDsk7LPnWOy4Xhw4eoGb3Kys.jpg?scale-down-to=2048&width=5824&height=3264 2048w,https://framerusercontent.com/images/XlRDsk7LPnWOy4Xhw4eoGb3Kys.jpg?scale-down-to=4096&width=5824&height=3264 4096w,https://framerusercontent.com/images/XlRDsk7LPnWOy4Xhw4eoGb3Kys.jpg?width=5824&height=3264 5824w",
+          "alt": "white mattress beside sectional sofa",
+          "width": 5824,
+          "height": 3264
+        }
+      ],
+      "related": [
+        "core-apartment",
+        "axis-office"
+      ]
+    }
+  }
+}

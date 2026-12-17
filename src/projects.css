@@ -1,0 +1,86 @@
+#projects {
+  position: relative;
+  z-index: 2;
+  overflow: clip;
+  background: var(--ref-colors-f2f2f2);
+  padding-block: var(--ref-spacing-120);
+}
+.works-heading, .work-item {
+  will-change: transform;
+  overflow: clip;
+}
+.works-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--ref-spacing-8);
+  margin-bottom: var(--ref-spacing-56);
+}
+.works-intro, .work-line {
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+.works-intro h2 { width: 49% }
+.works-intro p { width: 23%; color: var(--ref-colors-737373) }
+.works-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  row-gap: var(--ref-spacing-56);
+}
+.work-wide { width: 62% }
+.work-small { width: 35% }
+.work-last { width: 70%; margin-inline: auto }
+.work-card {
+  display: block;
+  color: var(--ref-colors-0f0f0f);
+}
+.work-card:focus-visible { outline: 2px solid currentColor; outline-offset: -2px }
+.work-card img {
+  width: 100%;
+  height: 510px;
+  object-fit: cover;
+  margin-bottom: var(--ref-spacing-8);
+}
+.work-last img { height: 600px }
+.work-caption {
+  height: 22px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: var(--ref-spacing-16);
+}
+.work-line {
+  align-items: center;
+  white-space: nowrap;
+  flex: none;
+  transition: transform 1.5s linear(0, .08 4%, .196 6.78%, .439 13.4%, .609 20%, .729 26.7%, .813 33.4%, .872 40%, .913 46.7%, .947 58%, .983 76%, 1);
+}
+.work-line + .work-line span:first-child {
+  transition: color 1.2s linear(0,.28 6%,.63 17%,.85 35%,.97 72%,1);
+}
+.work-card:is(:hover,:focus-visible) .work-line {
+  transform: translateY(calc(-100% - var(--ref-spacing-16)));
+}
+.work-card:is(:hover,:focus-visible) .work-line + .work-line span:first-child {
+  color: var(--ref-colors-737373);
+}
+.works-list .action.plain {
+  margin-inline: auto;
+  height: 25px;
+  padding: 2px 0 0;
+  align-items: flex-start;
+}
+@media (max-width: 767.98px) {
+  #projects { --gutter: 16px; padding-block: var(--ref-spacing-80) }
+  .works-intro { flex-direction: column; gap: var(--ref-spacing-24) }
+  .works-intro h2, .works-intro p, .work-item { width: 100% }
+  .works-list { row-gap: var(--ref-spacing-32) }
+  .work-card img { height: 392px }
+}
+@media (prefers-reduced-motion: reduce) {
+  .work-line, .work-line + .work-line span:first-child { transition: none }
+}
+.works-all { display: flex; width: 100% }

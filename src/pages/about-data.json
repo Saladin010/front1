@@ -1,0 +1,207 @@
+{
+  "hero": {
+    "heading": "We design interior and architectural spaces with clarity, structure, and purpose from concept to completion.",
+    "ctaLabel": "Get in Touch",
+    "ctaHref": "/contact#contact",
+    "image": {
+      "base": "https://framerusercontent.com/images/BW45rqYRQtNx0SVZjIX06xH84.jpg",
+      "width": 4096,
+      "height": 4096,
+      "alt": "white ceramic sink beside window"
+    }
+  },
+  "story": {
+    "badge": "Our Story",
+    "leadTitle": "Every space tells a story.",
+    "leadBody": "Through thoughtful material choices, considered details, and a balance of form and function, each interior is designed to feel timeless, personal, and effortless.",
+    "paragraphs": [
+      "Established in 2014, the studio has evolved into a practice shaping refined interior and architectural spaces.",
+      "Every project begins with intention, structure, and a deep understanding of context. Design and execution come together through a balanced, detail-driven approach.",
+      "Thoughtful, functional, and enduring spaces brought to life. Defined by consistency, guided by purpose, and built to enhance everyday living."
+    ],
+    "portrait": {
+      "base": "https://framerusercontent.com/images/ZepVPrK6EUhtumEVgx1gL4Y.jpg",
+      "width": 5714,
+      "height": 7999,
+      "alt": "gray padded chaise couch beside window"
+    },
+    "landscape": {
+      "base": "https://framerusercontent.com/images/AxJRQhgdpdEolEEQ1H3ohj5HU.jpg",
+      "width": 5376,
+      "height": 3584,
+      "alt": "gray padded chaise couch beside window"
+    }
+  },
+  "impact": {
+    "badge": "Impact",
+    "title": "Measured by experience and trust.",
+    "metrics": [
+      {
+        "digits": "10",
+        "suffix": "+",
+        "description": "We bring over a decade of experience shaping thoughtful and functional spaces."
+      },
+      {
+        "digits": "120",
+        "suffix": "+",
+        "description": "We’ve delivered projects across residential and commercial environments with clarity and precision."
+      },
+      {
+        "digits": "95",
+        "suffix": "%",
+        "description": "We maintain long-term collaborations built on trust and reliable execution."
+      }
+    ]
+  },
+  "team": {
+    "badge": "Our Team",
+    "titleLines": ["People ", "Behind the Work."],
+    "subtitle": "A small team focused on clarity, detail, and execution.",
+    "members": [
+      {
+        "name": "Daniel Carter",
+        "role": "Founder — Creative Direction",
+        "base": "https://framerusercontent.com/images/Es70prF5UI77i7tH2vflnpVLvQ.png",
+        "width": 1023,
+        "height": 1537
+      },
+      {
+        "name": "Olivia Reed",
+        "role": "Lead Architect",
+        "base": "https://framerusercontent.com/images/h17h1SjOYiUGENcKEQLE0Nl79bw.png",
+        "width": 1023,
+        "height": 1537
+      },
+      {
+        "name": "Ethan Brooks",
+        "role": "Senior Interior Designer",
+        "base": "https://framerusercontent.com/images/9jbSX5QBz83vhqOlO20VhFjqJjg.png",
+        "width": 1023,
+        "height": 1537
+      },
+      {
+        "name": "Charlotte Hayes",
+        "role": "Project Manager",
+        "base": "https://framerusercontent.com/images/syhjixb58Q4FBdaYzHOSDQFSc0Y.png",
+        "width": 1023,
+        "height": 1537
+      }
+    ]
+  },
+  "awards": {
+    "badge": "Award",
+    "title": "Recognized for our work.",
+    "subtitle": "Acknowledged for quality, detail, and design consistency.",
+    "items": [
+      {
+        "title": "Best Residential Interior Design",
+        "organization": "Global Design Awards",
+        "year": "2023"
+      },
+      {
+        "title": "Excellence in Architecture",
+        "organization": "International Architecture Awards",
+        "year": "2024"
+      },
+      {
+        "title": "Best Renovation & Transformation",
+        "organization": "Modern Design Awards",
+        "year": "2024"
+      },
+      {
+        "title": "Outstanding Space Planning Project",
+        "organization": "Interior Design Excellence Awards",
+        "year": "2026"
+      }
+    ]
+  },
+  "trusted": {
+    "title": "Trusted by clients across residential and commercial projects",
+    "slots": [
+      [
+        {
+          "src": "https://framerusercontent.com/images/PTdrPmiSsKSa7pwDMjZbbOWg.png?width=220&height=40",
+          "width": 220,
+          "height": 40,
+          "alt": "Client logo 1"
+        },
+        {
+          "src": "https://framerusercontent.com/images/q2XrcV60CBV012o002FpCElGYo.png?width=169&height=40",
+          "width": 169,
+          "height": 40,
+          "alt": "Client logo 2"
+        }
+      ],
+      [
+        {
+          "src": "https://framerusercontent.com/images/sTGweeBgTSt8PxM8x7fu9Hv0Rk.png?width=235&height=40",
+          "width": 235,
+          "height": 40,
+          "alt": "Client logo 3"
+        },
+        {
+          "src": "https://framerusercontent.com/images/MmhX7xooSphF19xTKIAfPFHM.png?width=100&height=40",
+          "width": 100,
+          "height": 40,
+          "alt": "Client logo 4"
+        }
+      ],
+      [
+        {
+          "src": "https://framerusercontent.com/images/Lkj74iRAYgLsKpKj66XaPKbalw.png?width=209&height=40",
+          "width": 209,
+          "height": 40,
+          "alt": "Client logo 5"
+        },
+        {
+          "src": "https://framerusercontent.com/images/3HH9aN5VQ3XgcmNh4wFRK264cBM.png?width=272&height=40",
+          "width": 272,
+          "height": 40,
+          "alt": "Client logo 6"
+        }
+      ],
+      [
+        {
+          "src": "https://framerusercontent.com/images/neeRV7rw8HcBfv07kwNLeEbB2xc.png?width=218&height=40",
+          "width": 218,
+          "height": 40,
+          "alt": "Client logo 7"
+        },
+        {
+          "src": "https://framerusercontent.com/images/PTPkvInpgGeFkQ661kohmZG8Wlk.png?width=287&height=40",
+          "width": 287,
+          "height": 40,
+          "alt": "Client logo 8"
+        }
+      ],
+      [
+        {
+          "src": "https://framerusercontent.com/images/sdSviHPs6dbHzZWDYsHSh7Qdog.png?width=167&height=40",
+          "width": 167,
+          "height": 40,
+          "alt": "Client logo 9"
+        },
+        {
+          "src": "https://framerusercontent.com/images/lYpMNGhrvrcRSOZMWshcSrHDGA.png?width=133&height=40",
+          "width": 133,
+          "height": 40,
+          "alt": "Client logo 10"
+        }
+      ],
+      [
+        {
+          "src": "https://framerusercontent.com/images/VPtmfGls3kjgR9ZwTqaAzBPiY.png?width=248&height=40",
+          "width": 248,
+          "height": 40,
+          "alt": "Client logo 11"
+        },
+        {
+          "src": "https://framerusercontent.com/images/WGh5QQiPYZNm3KzAivEWo1IWGc.png?width=135&height=40",
+          "width": 135,
+          "height": 40,
+          "alt": "Client logo 12"
+        }
+      ]
+    ]
+  }
+}

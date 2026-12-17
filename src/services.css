@@ -1,0 +1,82 @@
+#service {
+  position: relative;
+  z-index: 2;
+  overflow: clip;
+  padding-block: var(--ref-spacing-120);
+  color: var(--ref-colors-f2f2f2);
+  background: var(--ref-colors-0f0f0f);
+}
+.service-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  overflow: clip;
+  will-change: transform;
+}
+.service-heading, .service-card {
+  position: sticky;
+  top: 160px;
+  z-index: 1;
+  overflow: clip;
+}
+.service-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--ref-spacing-8);
+  width: 40%;
+  min-height: 366px;
+  padding: 16px 16px 16px 0;
+}
+.service-description { color: var(--ref-colors-b5b5b5) }
+.service-heading p {
+  margin-top: var(--ref-spacing-16);
+  max-width: 333px;
+}
+.service-stack {
+  display: flex;
+  flex-direction: column;
+  width: 57%;
+  gap: var(--ref-spacing-240);
+  overflow: clip;
+}
+.service-card {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--ref-spacing-16);
+  padding: var(--ref-spacing-16);
+  background: var(--ref-colors-0f0f0f);
+}
+.service-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border: 1px solid var(--ref-colors-2a2a2a);
+}
+.service-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.service-copy h3 { margin-block: var(--ref-spacing-24) var(--ref-spacing-16) }
+.service-card img {
+  width: 100%;
+  height: 334px;
+  object-fit: cover;
+}
+@media (max-width: 767.98px) {
+  #service { --gutter: 16px; padding-block: var(--ref-spacing-80) }
+  .service-layout { flex-direction: column; gap: var(--ref-spacing-80) }
+  .service-heading, .service-stack { width: 100% }
+  .service-heading { padding: 0; min-height: 0 }
+  .service-heading p { max-width: none }
+  .service-card { grid-template-columns: minmax(0, 1fr) }
+  .service-copy { gap: var(--ref-spacing-55) }
+}
+@media (min-width: 768px) {
+  /* Align the portrait crops with the pixel grid on the moving card layers. */
+  .service-card:nth-child(-n+2) img {
+    object-position: 50% calc(50% - .375px);
+  }
+}

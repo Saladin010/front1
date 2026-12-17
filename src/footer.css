@@ -1,0 +1,74 @@
+.studio-footer {
+  position: relative;
+  z-index: 2;
+  overflow: clip;
+  color: var(--ref-colors-f2f2f2);
+  background: var(--ref-colors-0f0f0f);
+  padding-block: var(--ref-spacing-80) var(--ref-spacing-24);
+}
+.footer-inner { will-change: transform }
+.footer-top, .footer-links, .footer-bottom {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+.newsletter form {
+  margin-top: var(--ref-spacing-24);
+  display: flex;
+  align-items: center;
+  gap: var(--ref-spacing-16);
+}
+.newsletter input {
+  box-sizing: border-box;
+  background: transparent;
+  width: 176px;
+  min-width: 0;
+  padding: 5px;
+  color: var(--ref-colors-999999);
+  box-shadow: inset 0 -1px var(--ref-colors-2a2a2a);
+}
+.newsletter input::placeholder { color: inherit; opacity: 1 }
+.newsletter input:focus-visible { outline: 1px solid currentColor }
+.newsletter .action {
+  margin: 8px;
+  --travel: 705px;
+  --ease-arrow: linear(0,.004 6.7%,.011 13.4%,.022 20%,.037 26.7%,.057 33.4%,.086 40%,.125 46.7%,.184 53.4%,.283 60%,.513 66.8%,.773 73.3%,.934 85.5%,1);
+}
+.newsletter .arrow svg + svg { color: var(--ref-colors-b5b5b5) }
+.footer-links { width: 50% }
+.footer-links nav {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--ref-spacing-8);
+}
+.footer-links nav:last-child { align-items: flex-end; gap: var(--ref-spacing-16) }
+.footer-links .roll { align-items: flex-start }
+.footer-logo {
+  margin-block: var(--ref-spacing-80) var(--ref-spacing-16);
+  padding: 2px;
+  display: flex;
+  justify-content: center;
+  overflow: clip;
+}
+.footer-logo .fit-text { flex: none; width: 102% }
+.footer-logo svg { overflow: hidden }
+.footer-bottom {
+  border-top: 1px solid var(--ref-colors-2a2a2a);
+  padding-top: var(--ref-spacing-24);
+}
+.footer-bottom p { color: var(--ref-colors-737373); width: 50% }
+.footer-bottom a:hover { text-decoration: underline }
+@media (max-width: 1100px) {
+  .footer-top { flex-direction: column; gap: var(--ref-spacing-56) }
+  .footer-links { width: 100% }
+}
+@media (max-width: 767.98px) {
+  .studio-footer { --gutter: 16px }
+  .newsletter { width: max-content; max-width: calc(100% + 8px) }
+  .footer-links { flex-direction: column; gap: var(--ref-spacing-48); width: 50% }
+  .footer-links nav:last-child { align-items: flex-start }
+  .footer-bottom { flex-direction: column; gap: var(--ref-spacing-16) }
+  .footer-bottom p { width: 100% }
+}
+

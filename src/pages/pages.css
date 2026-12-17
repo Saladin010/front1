@@ -1,0 +1,33 @@
+.subpage-placeholder {
+  min-height: 70vh;
+  padding-block: 144px 96px;
+  background: var(--ref-colors-f2f2f2);
+  color: var(--ref-colors-0f0f0f);
+}
+
+.subpage-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--ref-spacing-24);
+  max-width: 720px;
+}
+
+.subpage-copy {
+  color: var(--ref-colors-737373);
+}
+
+.subpage-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ref-spacing-24);
+  margin-top: var(--ref-spacing-8);
+}
+
+@media (max-width: 767.98px) {
+  .subpage-placeholder {
+    --gutter: 16px;
+    padding-block: 112px 72px;
+  }
+}

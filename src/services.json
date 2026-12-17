@@ -1,0 +1,54 @@
+[
+  {
+    "number": "/01  ",
+    "title": "Interior Design",
+    "description": "We design interiors that are simple, functional, and aligned with how the space is used every day.",
+    "scope": "Layout planning · Material selection · Furniture guidance",
+    "image": {
+      "src": "https://framerusercontent.com/images/zU3HOItMDdrHrp9nQlfada9w41g.jpg?width=3584&height=5376",
+      "srcset": "https://framerusercontent.com/images/zU3HOItMDdrHrp9nQlfada9w41g.jpg?scale-down-to=1024&width=3584&height=5376 682w,https://framerusercontent.com/images/zU3HOItMDdrHrp9nQlfada9w41g.jpg?scale-down-to=2048&width=3584&height=5376 1365w,https://framerusercontent.com/images/zU3HOItMDdrHrp9nQlfada9w41g.jpg?scale-down-to=4096&width=3584&height=5376 2730w,https://framerusercontent.com/images/zU3HOItMDdrHrp9nQlfada9w41g.jpg?width=3584&height=5376 3584w",
+      "alt": "",
+      "width": 3584,
+      "height": 5376
+    }
+  },
+  {
+    "number": "/02",
+    "title": "Architecture",
+    "description": "We create structures that are practical, well-planned, and built to last.",
+    "scope": "Concept design · Floor plans · Working drawings",
+    "image": {
+      "src": "https://framerusercontent.com/images/4HdNPHeshnkG748ciAYklMARsaQ.jpg?width=3584&height=5120",
+      "srcset": "https://framerusercontent.com/images/4HdNPHeshnkG748ciAYklMARsaQ.jpg?scale-down-to=1024&width=3584&height=5120 716w,https://framerusercontent.com/images/4HdNPHeshnkG748ciAYklMARsaQ.jpg?scale-down-to=2048&width=3584&height=5120 1433w,https://framerusercontent.com/images/4HdNPHeshnkG748ciAYklMARsaQ.jpg?scale-down-to=4096&width=3584&height=5120 2867w,https://framerusercontent.com/images/4HdNPHeshnkG748ciAYklMARsaQ.jpg?width=3584&height=5120 3584w",
+      "alt": "",
+      "width": 3584,
+      "height": 5120
+    }
+  },
+  {
+    "number": "/03",
+    "title": "Space Planning",
+    "description": "We organize layouts to improve flow, usability, and overall efficiency.",
+    "scope": "Zoning layout · Circulation flow · Space optimization",
+    "image": {
+      "src": "https://framerusercontent.com/images/AxJRQhgdpdEolEEQ1H3ohj5HU.jpg?width=5376&height=3584",
+      "srcset": "https://framerusercontent.com/images/AxJRQhgdpdEolEEQ1H3ohj5HU.jpg?scale-down-to=512&width=5376&height=3584 512w,https://framerusercontent.com/images/AxJRQhgdpdEolEEQ1H3ohj5HU.jpg?scale-down-to=1024&width=5376&height=3584 1024w,https://framerusercontent.com/images/AxJRQhgdpdEolEEQ1H3ohj5HU.jpg?scale-down-to=2048&width=5376&height=3584 2048w,https://framerusercontent.com/images/AxJRQhgdpdEolEEQ1H3ohj5HU.jpg?scale-down-to=4096&width=5376&height=3584 4096w,https://framerusercontent.com/images/AxJRQhgdpdEolEEQ1H3ohj5HU.jpg?width=5376&height=3584 5376w",
+      "alt": "",
+      "width": 5376,
+      "height": 3584
+    }
+  },
+  {
+    "number": "/04  ",
+    "title": "Renovation",
+    "description": "We update existing spaces to improve layout, function, and overall usability.",
+    "scope": "Site assessment · Layout updates · Material upgrades",
+    "image": {
+      "src": "https://framerusercontent.com/images/T73RDzY4YTBKLYXBFOZe8f6QCMQ.jpg?width=3584&height=5376",
+      "srcset": "https://framerusercontent.com/images/T73RDzY4YTBKLYXBFOZe8f6QCMQ.jpg?scale-down-to=1024&width=3584&height=5376 682w,https://framerusercontent.com/images/T73RDzY4YTBKLYXBFOZe8f6QCMQ.jpg?scale-down-to=2048&width=3584&height=5376 1365w,https://framerusercontent.com/images/T73RDzY4YTBKLYXBFOZe8f6QCMQ.jpg?scale-down-to=4096&width=3584&height=5376 2730w,https://framerusercontent.com/images/T73RDzY4YTBKLYXBFOZe8f6QCMQ.jpg?width=3584&height=5376 3584w",
+      "alt": "",
+      "width": 3584,
+      "height": 5376
+    }
+  }
+]

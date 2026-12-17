@@ -1,0 +1,74 @@
+[
+  {
+    "label": "Site",
+    "links": [
+      {
+        "text": "Home",
+        "href": "/"
+      },
+      {
+        "text": "About",
+        "href": "/about"
+      },
+      {
+        "text": "Projects",
+        "href": "/projects"
+      },
+      {
+        "text": "Services",
+        "href": "/#service"
+      },
+      {
+        "text": "Contact",
+        "href": "/contact#contact"
+      }
+    ]
+  },
+  {
+    "label": "Legal",
+    "links": [
+      {
+        "text": "Privacy Policy",
+        "href": "/privacy-policy"
+      },
+      {
+        "text": "Terms & Conditions",
+        "href": "/terms-conditions"
+      }
+    ]
+  },
+  {
+    "label": "Social",
+    "links": [
+      {
+        "text": "Twitter",
+        "href": "https://x.com/DesignsByGolem"
+      },
+      {
+        "text": "Instagram",
+        "href": "https://www.instagram.com/hariom_022/"
+      },
+      {
+        "text": "Linkedin",
+        "href": "https://www.linkedin.com/in/hari-om-075541211/"
+      }
+    ]
+  },
+  {
+    "label": "Contact",
+    "links": [
+      {
+        "text": "salaheldin.dev@gmail.com",
+        "href": "mailto:salaheldin.dev@gmail.com"
+      },
+      {
+        "text": "01104136883",
+        "href": "tel:01104136883"
+      },
+      {
+        "text": "Zagazig, Egypt",
+        "href": "https://maps.app.goo.gl/aZoDxxxMQwESv5ob7"
+      }
+    ]
+  }
+]

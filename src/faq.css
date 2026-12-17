@@ -1,0 +1,70 @@
+#faq {
+  position: relative;
+  z-index: 2;
+  overflow: clip;
+  background: var(--ref-colors-f2f2f2);
+  color: var(--ref-colors-0f0f0f);
+  padding-block: var(--ref-spacing-120);
+}
+.faq-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  will-change: transform;
+}
+.faq-heading, .faq-list {
+  display: flex;
+  flex-direction: column;
+}
+.faq-heading {
+  width: 40%;
+  align-items: flex-start;
+  gap: var(--ref-spacing-8);
+}
+#faq p { color: var(--ref-colors-737373) }
+.faq-heading p {
+  max-width: 315px;
+  margin-top: var(--ref-spacing-16);
+}
+.faq-list { width: 51%; gap: var(--ref-spacing-10) }
+.faq-item {
+  position: relative;
+  padding: var(--ref-padding-24-12);
+}
+.faq-item::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-bottom: 1px solid var(--ref-colors-d9d9d9);
+  pointer-events: none;
+}
+.faq-item:first-child::after { border-top: 1px solid var(--ref-colors-d9d9d9) }
+.faq-item button {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: flex-start;
+  text-align: left;
+  gap: var(--ref-spacing-10);
+}
+.faq-item button::after { content: ""; position: absolute; inset: 0 }
+.faq-item button:focus-visible { outline: 2px solid currentColor; outline-offset: 4px }
+.faq-item svg {
+  flex: none;
+  transition: transform 950ms linear(0, 0 6%, .15 13%, .406 20%, .598 27%, .742 35%, .82 42%, .88 48%, .92 55%, .946 62%, .96 69%, .98 83%, 1);
+}
+.faq-item [aria-expanded=true] svg { transform: rotate(45deg) }
+.faq-answer {
+  overflow: hidden;
+  margin-top: var(--ref-spacing-10);
+  margin-right: 34px;
+}
+@media (max-width: 767.98px) {
+  #faq { --gutter: 16px; padding-block: var(--ref-spacing-80) }
+  .faq-layout { flex-direction: column; gap: var(--ref-spacing-56) }
+  .faq-heading, .faq-list { width: 100% }
+  .faq-heading p { max-width: none }
+}
+@media (prefers-reduced-motion: reduce) {
+  .faq-item svg { transition: none }
+}
